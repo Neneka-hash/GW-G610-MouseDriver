@@ -1,0 +1,32 @@
+#include <windows.h>
+
+1 ICON "G610.ico"
+1 24 "G610.manifest"
+
+1 VERSIONINFO
+FILEVERSION     1,0,0,0
+PRODUCTVERSION  1,0,0,0
+FILEFLAGSMASK   0x3fL
+FILEFLAGS       0x0L
+FILEOS          VOS_NT_WINDOWS32
+FILETYPE        VFT_APP
+FILESUBTYPE     VFT2_UNKNOWN
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080404b0"
+        BEGIN
+            VALUE "CompanyName",      "local"
+            VALUE "FileDescription",  "长城 G610 鼠标本地驱动"
+            VALUE "FileVersion",      "1.0.0.0"
+            VALUE "InternalName",     "G610"
+            VALUE "OriginalFilename", "G610.exe"
+            VALUE "ProductName",      "长城 G610 鼠标驱动 (本地版)"
+            VALUE "ProductVersion",   "1.0.0.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x804, 1200
+    END
+END
